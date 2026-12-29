@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/app.js
+!/style.css
+!/assets/
+/assets/car-front.svg
+/assets/atom.svg
+/assets/ticket.svg
+/assets/calendar-check.svg
+/assets/bash.svg
+/assets/messages-square.svg
